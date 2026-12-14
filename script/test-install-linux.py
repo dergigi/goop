@@ -110,7 +110,7 @@ class InstallerTests(unittest.TestCase):
         for installed in (False, True):
             result, calls = self.run_installer(platform="Darwin", extra=["brew"], installed=installed)
             self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertIn(["brew", "upgrade" if installed else "install", "--cask", "dergigi/goop/goop"], calls)
+            self.assertIn(["brew", "upgrade" if installed else "install", "--cask", "dergigi/tap/goop"], calls)
             self.assertFalse(any(c[0] in ("curl", "flatpak", "sudo") for c in calls))
 
     def test_unknown_os_and_immutable_missing_tools_stop(self):

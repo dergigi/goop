@@ -11,10 +11,10 @@ Goop is designed for people who love the keyboard and would rather reach for a s
 ### Install with Homebrew (macOS)
 
 ```sh
-brew install --cask dergigi/goop/goop
+brew install --cask dergigi/tap/goop
 ```
 
-The [Goop tap](https://github.com/dergigi/homebrew-goop) supports Apple Silicon and Intel Macs and tracks published stable releases. Current macOS builds are ad-hoc signed and not notarized; installation through Homebrew does not remove macOS's first-launch security checks.
+The [shared Homebrew tap](https://github.com/dergigi/homebrew-tap) supports Apple Silicon and Intel Macs and tracks published stable releases. Current macOS builds are ad-hoc signed and not notarized; installation through Homebrew does not remove macOS's first-launch security checks.
 
 ### Install on macOS / Linux
 

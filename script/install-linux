@@ -33,9 +33,9 @@ if [[ $platform == Darwin ]]; then
     command -v brew >/dev/null || fail 'Homebrew setup did not finish. Visit https://brew.sh and try again.'
     brew update
     if brew list --cask goop >/dev/null 2>&1; then
-        brew upgrade --cask dergigi/goop/goop
+        brew upgrade --cask dergigi/tap/goop
     else
-        brew install --cask dergigi/goop/goop
+        brew install --cask dergigi/tap/goop
     fi
     printf '\nGoop is installed. Open it from Applications.\n'
     exit 0

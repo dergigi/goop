@@ -59,17 +59,17 @@ build-only validation without requiring a finalized changelog entry.
 
 ## Homebrew tap
 
-The macOS cask lives in [dergigi/homebrew-goop](https://github.com/dergigi/homebrew-goop) and uses the published release's architecture-specific DMGs and SHA-256 checksums. Its homepage is https://goop.dergigi.com/.
+The macOS cask lives in [dergigi/homebrew-tap](https://github.com/dergigi/homebrew-tap) and uses the published release's architecture-specific DMGs and SHA-256 checksums. Its homepage is https://goop.dergigi.com/.
 
 After publishing and verifying a stable release, run the tap's **Update cask** workflow for an immediate update:
 
 ```sh
-gh workflow run update.yml --repo dergigi/homebrew-goop
+gh workflow run update.yml --repo dergigi/homebrew-tap
 ```
 
 An hourly scheduled run also checks for updates; GitHub may delay scheduled jobs. The updater ignores drafts and prereleases, refuses downgrades, and checks both DMG checksums against SHA256SUMS and GitHub's asset digests. It uses only the tap repository's standard GitHub Actions token. Monitor the workflow result after each release.
 
-Goop only notifies users about new releases. The cask uses normal Homebrew updates: `brew upgrade --cask dergigi/goop/goop`. The tap preserves user data on uninstall and does not bypass Gatekeeper. Developer ID signing and notarization remain separate release-packaging work.
+Goop only notifies users about new releases. The cask uses normal Homebrew updates: `brew upgrade --cask dergigi/tap/goop`. The tap preserves user data on uninstall and does not bypass Gatekeeper. Developer ID signing and notarization remain separate release-packaging work.
 
 ## AUR
 
